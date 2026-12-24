@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Restful-Booker API Suite">
+    <test name="All API Tests">
+        <classes>
+            <class name="tests.BookingTests"/>
+            <class name="tests.NegativeTests"/>
+            <class name="tests.ValidationTests"/>
+        </classes>
+    </test>
+</suite>
